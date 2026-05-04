@@ -98,8 +98,7 @@ City-Traffic-Simulation/
 ├── Simulation.py              # Main Python source code
 ├── README.md                  # Project documentation
 ├── screenshots/               # Project output screenshots
-│   └── simulation-output.png
-└── report/                    # Academic project report (Coming Soon)
+    └── simulation-output.png
 ```
 
 ---

@@ -229,5 +229,7 @@ python Simulation.py
 ## Author
 
 **Fateha Hossain Anushka**
+---
 Computer Science & Engineering
+---
 Computer Graphics Lab Project
